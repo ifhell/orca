@@ -120,6 +120,13 @@ export const AGENT_SESSION_SETUP_COMMANDS = [
     slashCommand: '/login',
     installCommand: 'npm install -g @tencent-ai/codebuddy-code'
   },
+  {
+    agent: 'atomcode',
+    loginCommand: ['atomcode', 'login'],
+    installCommand: 'npm install -g @atomgit.com/atomcode',
+    windowsInstallScript:
+      'https://raw.atomgit.com/atomgit_atomcode/atomcode/raw/main/scripts/install.ps1'
+  },
   // An `agy` login signs in only chats on agy's own home (`system`); Orca's homes keep their own.
   {
     agent: 'antigravity',

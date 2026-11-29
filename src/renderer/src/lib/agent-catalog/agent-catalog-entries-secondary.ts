@@ -149,6 +149,12 @@ export function secondaryAgentCatalogEntries(): AgentCatalogEntry[] {
       homepageUrl: 'https://www.codebuddy.ai/cli'
     },
     {
+      id: 'atomcode',
+      label: translate('auto.lib.agent.catalog.atomcode_label', 'AtomCode'),
+      cmd: 'atomcode',
+      homepageUrl: 'https://atomgit.com/atomgit_atomcode/atomcode'
+    },
+    {
       id: 'jcode',
       label: translate('auto.lib.agent.catalog.jcode_label', 'Jcode'),
       cmd: 'jcode',

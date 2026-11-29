@@ -217,6 +217,13 @@ export const deliverClineInstructions = givenEachStart(async ({ text, cwd }) => 
   return {}
 })
 
+// AtomCode's three-tier loader reads the folder's ATOMCODE.md ahead of AGENTS.md and CLAUDE.md when
+// a session starts, so every launch rewrites it with the current text.
+export const deliverAtomCodeInstructions = givenEachStart(async ({ text, cwd }) => {
+  await writeFolderContextFile(cwd, 'ATOMCODE.md', 'AtomCode', text)
+  return {}
+})
+
 // Devin reads the folder's AGENTS.local.md as an always-on rule at `session/new` and keeps it with
 // the session, so a reopened chat keeps the text it began with (checked live on 3000.14.30821).
 export const deliverDevinInstructions = keptWithSession(async ({ text, cwd }) => {

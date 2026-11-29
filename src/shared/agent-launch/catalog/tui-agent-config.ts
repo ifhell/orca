@@ -71,6 +71,11 @@ const TUI_AGENT_CONFIG_SOURCE: Record<TuiAgent, TuiAgentConfigSource> = {
     submitRetryDelayMs: 1200
   },
   autohand: { detectCmd: 'autohand', promptInjectionMode: 'stdin-after-start' },
+  atomcode: {
+    detectCmd: 'atomcode',
+    // Why: `atomcode -p` is headless (runs once and exits), so launch the bare TUI and inject after startup.
+    promptInjectionMode: 'stdin-after-start'
+  },
   ante: {
     detectCmd: 'ante',
     // Why: `ante --prompt` is headless (runs once and exits), so launch the bare TUI and inject after startup.

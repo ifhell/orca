@@ -262,6 +262,13 @@ export const SKILL_INSTALL_PROVIDERS = Object.freeze([
     displayName: 'DeepSeek Harness',
     globalSegments: null,
     workspaceSegments: null
+  },
+  // AtomCode reads the canonical `.agents/skills` roots alongside its own.
+  {
+    id: 'atomcode',
+    displayName: 'AtomCode',
+    globalSegments: null,
+    workspaceSegments: null
   }
 ] satisfies SkillInstallProviderEntry[])
 

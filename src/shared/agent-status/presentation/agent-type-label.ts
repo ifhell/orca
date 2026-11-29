@@ -35,7 +35,8 @@ const WELL_KNOWN_LABELS: Record<string, string> = {
   dsh: 'DeepSeek Harness',
   dsb: 'DeepSeek Build',
   jcode: 'Jcode',
-  kiro: 'Kiro'
+  kiro: 'Kiro',
+  atomcode: 'AtomCode'
 }
 
 export function formatAgentTypeLabel(agentType: AgentType | null | undefined): string {

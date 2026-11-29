@@ -134,6 +134,12 @@ const NATIVE_CHAT_AGENT_PROFILES: Record<NativeChatAgent, NativeChatAgentProfile
   codebuddy: {
     skillPrefix: '/',
     skillSourceOwner: 'codebuddy'
+  },
+  // AtomCode reads shared and `.claude` skill folders beside its own (its standard skill roots).
+  atomcode: {
+    skillPrefix: '/',
+    skillSourceOwner: 'atomcode',
+    readsSkillFoldersOf: ['claude']
   }
 }
 
