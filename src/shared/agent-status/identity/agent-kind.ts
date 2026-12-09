@@ -15,11 +15,13 @@ const TUI_AGENT_KIND_BY_AGENT = {
   opencode: 'opencode',
   opencode2: 'opencode2',
   'mimo-code': 'mimo-code',
+  'minimax-code': 'minimax-code',
   pi: 'pi',
   omp: 'omp',
   'prime-agent': 'prime-agent',
   qoder: 'qoder',
   'qoder-cn': 'qoder-cn',
+  gemini: 'gemini',
   antigravity: 'antigravity',
   aider: 'aider',
   goose: 'goose',
@@ -50,7 +52,8 @@ const TUI_AGENT_KIND_BY_AGENT = {
   zcode: 'zcode',
   dsh: 'dsh',
   jcode: 'jcode',
-  atomcode: 'atomcode'
+  atomcode: 'atomcode',
+  reasonix: 'reasonix'
 } satisfies Record<TuiAgent, ConcreteAgentKind>
 
 // Persisted settings/IPC may contain unknown strings despite the exhaustive type; retain telemetry with other.

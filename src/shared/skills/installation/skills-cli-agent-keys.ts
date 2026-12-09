@@ -13,11 +13,14 @@ export const SKILLS_CLI_AGENT_KEY_BY_TUI_AGENT = {
   opencode: 'opencode',
   opencode2: 'opencode',
   'mimo-code': null,
+  // Why: the community skills CLI has no MiniMax Code target key yet.
+  'minimax-code': null,
   pi: 'pi',
   omp: null,
   'prime-agent': null,
   qoder: 'qoder',
   'qoder-cn': 'qoder-cn',
+  gemini: 'gemini-cli',
   antigravity: 'antigravity',
   aider: null,
   goose: 'goose',
@@ -50,5 +53,6 @@ export const SKILLS_CLI_AGENT_KEY_BY_TUI_AGENT = {
   // DSH uses Cordis plugins rather than a skills --agent target.
   dsh: null,
   jcode: null,
-  atomcode: null
+  atomcode: null,
+  reasonix: null
 } satisfies Record<TuiAgent, string | null>
